@@ -44,4 +44,22 @@ ByeBye <-----
 
 The conflict has been resolved successfully and we can merge again, without conflicts
 
+2026-06-01 18:36:35 AGB
+
+There are these files in the .git folder: preimage, postimage.
+
+```bash
+cat .git/rr-cache/c21f65b09c725b38776b436de4f0f353849e03a7/preimage
+<<<<<<<
+Hello
+=======
+Hi
+>>>>>>>
+```
+
+```bash
+cat .git/rr-cache/c21f65b09c725b38776b436de4f0f353849e03a7/postimage
+Hi
+Hello
+```
 
