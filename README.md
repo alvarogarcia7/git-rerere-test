@@ -1,3 +1,13 @@
+# Git's ReReRe Feature - Testing
+
+ReReRe: Reuse Recorded Resolution: https://git-scm.com/book/en/v2/Git-Tools-Rerere
+
+> it allows you to ask Git to remember how you’ve resolved a hunk conflict so that the next time it sees the same conflict, Git can resolve it for you automatically.
+
+A test following this gist: https://gist.github.com/skipcloud/f1033afb4fa5681d69fa63458cc95928 (kept as rerere.md)
+
+## Notes
+
 2026-06-01 18:28:10 AGB
 
 Enable git's rerere:
